@@ -1,0 +1,88 @@
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-color: #f0f0f0;
+    font-family: Arial, sans-serif;
+}
+
+/* Calculator outer box */
+#calculatorOutter {
+    background-color: #222;
+    padding: 20px;
+    border-radius: 12px;
+    width: 260px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+}
+
+#results {
+    
+    width: 100%;
+    height: 50px;
+    font-size: 24px;
+    text-align: right;
+    padding: 10px;
+    border: none;
+    border-radius: 8px;
+    margin-bottom: 10px;
+    box-sizing: border-box; 
+}
+
+/* Top buttons container */
+#topButtons {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+    margin-bottom: 10px;  /* ✅ this creates space below */
+}
+
+/* Make both buttons equal width */
+#clearButton,
+#backSpace {
+    flex: 0 0 calc((100% - 30px) / 4);  /* same as calculatorButton */
+    height: 50px;
+    font-size: 18px;
+    border-radius: 8px;
+    border: none;
+    cursor: pointer;
+    color: white;
+}
+
+/* Colors */
+#clearButton {
+    background-color: #e74c3c;
+}
+
+#backSpace {
+    background-color: #f39c12;
+}
+
+/* Hover */
+#clearButton:hover,
+#backSpace:hover {
+    background-color: #666;
+}
+
+.calculatorButtons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.calculatorButton {
+    flex: 0 0 calc((100% - 30px) / 4);
+    /* 3 gaps (10px each) = 30px total */
+    height: 50px;
+    font-size: 18px;
+    border: none;
+    border-radius: 12px;
+    cursor: pointer;
+    background-color: #444;
+    color: white;
+}
+
+* {
+    box-sizing: border-box;
+}
+
